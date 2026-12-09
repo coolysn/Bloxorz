@@ -111,7 +111,7 @@ function lahenda(kaart, algus, eesmark) {
   return { tee: null, uuritud: kust.size };       // lahendust pole
 }
 
-// ---------- Testkaardid ----------
+// Testikaardid
 // Originaalmängu 1. tase – teadaolev lühim lahendus on 7 käiku
 const TASE1 = `
 ###.......
